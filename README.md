@@ -6,17 +6,6 @@ This repository contains hands-on implementations of fundamental deep learning m
 
 ---
 
-## Repository Structure
-
-```text
-Deep-Learning-Implementations/
-│
-├── Natural-Language-Processing/
-├── Computer-Vision/
-└── requirements.txt
-```
-
----
 
 # Natural Language Processing
 
